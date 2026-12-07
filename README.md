@@ -1,22 +1,22 @@
 # Israel Gomes Moreira
 
-**Desenvolvedor de sistemas e aplicações web** · Belo Horizonte, MG
+**Software developer** · Belo Horizonte, Brazil
 
-Crio aplicações com foco em regras de negócio, dados e uma experiência clara para quem usa. Trabalho principalmente com **TypeScript, Python, PHP e SQL**, do planejamento à interface e à API.
+I build web applications that bring together clear user experiences, reliable business logic, and thoughtful data design. My work spans the interface, APIs, and the systems behind them, primarily using **TypeScript, Python, PHP, and SQL**.
 
-### Projetos em destaque
+### Featured work
 
-| Projeto | O que você encontra |
+| Project | Overview |
 | --- | --- |
-| [Vértice — Sistema de Estoque](https://github.com/israelgmoreira200800/SistemaEstoque) | Meu sistema de estoque, pedidos e produção em evolução para SaaS multiempresa. Inclui controle de acesso granular, movimentações auditáveis, relatórios e fluxos de produção. Desenvolvido com Next.js, TypeScript e Prisma. |
-| [Open Security Agent — fork](https://github.com/israelgmoreira200800/open-security-agent) | Fork do projeto de [iannini25](https://github.com/iannini25/open-security-agent), uma ferramenta aberta para avaliar segurança de código e agentes de programação. O repositório mantém o crédito e o histórico do projeto original. |
+| [Vértice — Inventory & Production](https://github.com/israelgmoreira200800/SistemaEstoque) | My inventory, orders, and production system, evolving into a multi-tenant SaaS. It includes granular access control, auditable stock movements, reporting, and production workflows. Built with Next.js, TypeScript, and Prisma. |
+| [Open Security Agent — fork](https://github.com/israelgmoreira200800/open-security-agent) | A fork of [iannini25's original project](https://github.com/iannini25/open-security-agent), an open-source tool for assessing the security of code and coding agents. Credit and project history remain with the original repository. |
 
-### Tecnologias
+### Tech stack
 
 **Web:** HTML, CSS, JavaScript, TypeScript, React, Next.js  
-**Backend e dados:** Python, Flask, PHP, MySQL, PostgreSQL, Prisma  
-**Ferramentas:** Git, Docker e testes automatizados
+**Backend & data:** Python, Flask, PHP, MySQL, PostgreSQL, Prisma  
+**Tools:** Git, Docker, automated testing
 
-Também desenvolvo a [Nuvexa Studio](https://nuvexastudio.com.br), voltada à criação de sites e sistemas. Alguns trabalhos acadêmicos e experimentos estão na aba [Repositórios](https://github.com/israelgmoreira200800?tab=repositories).
+I also run [Nuvexa Studio](https://nuvexastudio.com.br), where I build websites and software systems. You can explore my academic projects and experiments in [Repositories](https://github.com/israelgmoreira200800?tab=repositories).
 
-**Contato:** [Nuvexa Studio](https://nuvexastudio.com.br) · [GitHub](https://github.com/israelgmoreira200800)
+**Get in touch:** [Nuvexa Studio](https://nuvexastudio.com.br) · [GitHub](https://github.com/israelgmoreira200800)
